@@ -3,9 +3,9 @@
 > **Cryptographic Merkle Working Memory DAG, Automatic Fact Extraction & Multi-Turn Context Engine for Embodied AI Agents (`ZothOS`, `ZothOS-Lite`, `Zoth Studio v2`)**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-000000.svg)](https://opensource.org/licenses/MIT)
-[![Engine: Merkle CoT DAG](https://img.shields.io/badge/Memory_DAG-SHA256_Merkle_Chain-000000)](https://github.com/1nc0gn30/chain-of-thoughts)
-[![UI: 1-Bit Braille + Bayer 8x8](https://img.shields.io/badge/UI-1--Bit_Braille_%2B_Bayer_8x8-FFFFFF)](https://github.com/1nc0gn30/chain-of-thoughts)
-[![MCP: JSON-RPC 2.0 stdio](https://img.shields.io/badge/MCP-JSON--RPC_2.0_Stdio-000000)](https://github.com/1nc0gn30/chain-of-thoughts)
+[![Engine: Merkle CoT DAG](https://img.shields.io/badge/Memory_DAG-SHA256_Merkle_Chain-000000)](https://github.com/NullAITech/chain-of-thoughts)
+[![UI: 1-Bit Braille + Bayer 8x8](https://img.shields.io/badge/UI-1--Bit_Braille_%2B_Bayer_8x8-FFFFFF)](https://github.com/NullAITech/chain-of-thoughts)
+[![MCP: JSON-RPC 2.0 stdio](https://img.shields.io/badge/MCP-JSON--RPC_2.0_Stdio-000000)](https://github.com/NullAITech/chain-of-thoughts)
 [![Open Access: 100% Free](https://img.shields.io/badge/Access-100%25_Free_%26_Unlocked-000000)](https://nullai.tech)
 
 **Chain of Thoughts (`zoth-cot`)** solves stateless LLM amnesia in local and cloud agentic environments. Instead of sending isolated single-turn prompts to local models (`Ollama`) or cloud providers (`Anthropic Claude`, `OpenAI GPT-4o`, `xAI Grok-3`, `Google Gemini`, `DeepSeek R1`), **Chain of Thoughts** maintains a **Cryptographic Merkle Working Memory DAG** that:
@@ -167,7 +167,7 @@ npm test
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/1nc0gn30/chain-of-thoughts.git
+git clone https://github.com/NullAITech/chain-of-thoughts.git
 cd chain-of-thoughts
 
 # Start the Chain of Thoughts Web Studio & API Server (:8145)
